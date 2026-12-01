@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from typing import List
 
@@ -5,6 +6,12 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 BASE_DIR = Path(__file__).resolve().parent
+
+
+def _default_database_url() -> str:
+    if os.getenv("VERCEL"):
+        return "sqlite:////tmp/hc04_medguard.db"
+    return f"sqlite:///{(BASE_DIR.parent / 'hc04_medguard.db').as_posix()}"
 
 
 class Settings(BaseSettings):
@@ -15,7 +22,7 @@ class Settings(BaseSettings):
     environment: str = "development"
     api_v1_prefix: str = "/api/v1"
 
-    database_url: str = f"sqlite:///{(BASE_DIR.parent / 'hc04_medguard.db').as_posix()}"
+    database_url: str = _default_database_url()
     allowed_origins: str = "http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173"
 
     match_confidence_threshold: float = 0.78

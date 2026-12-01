@@ -1,0 +1,31 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "hc04-backend": {
+      "root": "hc04-backend",
+      "framework": "fastapi"
+    },
+    "hc04-frontend": {
+      "root": "hc04-frontend",
+      "framework": "nextjs",
+      "bindings": [
+        {
+          "type": "service",
+          "service": "hc04-backend",
+          "format": "url",
+          "env": "BACKEND_URL"
+        }
+      ]
+    },
+    "medguard-ai-frontend": {
+      "root": "MedGuard-AI-Frontend",
+      "framework": "nextjs"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": { "service": "hc04-frontend" }
+    }
+  ]
+}

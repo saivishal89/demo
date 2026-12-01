@@ -39,7 +39,7 @@ export function ErrorBanner({ error, onRetry }: ErrorBannerProps) {
             {details && <p className="text-xs text-red-800/90">{details}</p>}
             {isOffline && (
               <p className="text-xs text-red-800/90 pt-1">
-                Start the FastAPI backend (<code className="font-mono">uvicorn app.main:app --reload --port 8000</code>) or set{" "}
+                Verify the backend service is running (<code className="font-mono">BACKEND_URL</code> / <code className="font-mono">vercel dev</code>) or set{" "}
                 <code className="font-mono">NEXT_PUBLIC_ENABLE_DEMO_MODE=true</code> for offline UI preview.
               </p>
             )}

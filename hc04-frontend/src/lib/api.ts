@@ -10,7 +10,7 @@ import type {
 import { DEMO_ANALYSIS, DEMO_HEALTH, DEMO_REPORT, DEMO_SEARCH_ITEMS } from "@/lib/mockData";
 
 export const API_BASE_URL =
-  (process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000/api/v1").replace(/\/+$/, "");
+  (process.env.NEXT_PUBLIC_API_BASE_URL || "/api/v1").replace(/\/+$/, "");
 
 export function isDemoModeEnabled(): boolean {
   return process.env.NEXT_PUBLIC_ENABLE_DEMO_MODE === "true";
@@ -64,7 +64,7 @@ async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
     throw new ApiClientError(
       "BACKEND_UNAVAILABLE",
       "Unable to connect to the MedGuard AI backend.",
-      `Verify the FastAPI server is running at ${API_BASE_URL}.`,
+      `Verify the backend service is running and reachable via ${API_BASE_URL}.`,
       0,
     );
   }
@@ -185,7 +185,7 @@ export async function downloadReportPdf(analysisId: string): Promise<void> {
     throw new ApiClientError(
       "BACKEND_UNAVAILABLE",
       "Unable to download PDF report because the backend is unreachable.",
-      `Verify the FastAPI server is running at ${API_BASE_URL}.`,
+      `Verify the backend service is running and reachable via ${API_BASE_URL}.`,
       0,
     );
   }
