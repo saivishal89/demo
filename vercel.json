@@ -1,17 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
-    "hc04-backend": {
+    "backend": {
       "root": "hc04-backend",
       "framework": "fastapi"
     },
-    "hc04-frontend": {
+    "frontend": {
       "root": "hc04-frontend",
       "framework": "nextjs",
       "bindings": [
         {
           "type": "service",
-          "service": "hc04-backend",
+          "service": "backend",
           "format": "url",
           "env": "BACKEND_URL"
         }
@@ -25,7 +25,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": { "service": "hc04-frontend" }
+      "destination": { "service": "frontend" }
     }
   ]
 }
