@@ -1,0 +1,68 @@
+ingredient_id,name,display_name,drug_class,notes
+ING-001,paracetamol,Paracetamol (Acetaminophen),Analgesic / Antipyretic,Avoid exceeding total daily dose across combination products
+ING-002,ibuprofen,Ibuprofen,NSAID,Take with food; monitor stomach and kidney precautions
+ING-003,diclofenac,Diclofenac,NSAID,Monitor gastrointestinal and renal precautions
+ING-004,aspirin,Aspirin (Acetylsalicylic Acid),Antiplatelet / NSAID,Bleeding precaution especially with anticoagulants or other NSAIDs
+ING-005,clopidogrel,Clopidogrel,Antiplatelet,Requires CYP2C19 activation; avoid unreviewed PPI swaps
+ING-006,warfarin,Warfarin,Anticoagulant,Narrow therapeutic index; monitor INR and bleeding signs
+ING-007,metformin,Metformin,Antidiabetic (Biguanide),Review kidney status and contrast dye precautions
+ING-008,glimepiride,Glimepiride,Antidiabetic (Sulfonylurea),Monitor for symptoms of hypoglycemia
+ING-009,atorvastatin,Atorvastatin,Statin (Lipid-lowering),Report unexplained muscle pain or weakness
+ING-010,amlodipine,Amlodipine,Calcium Channel Blocker,Monitor blood pressure and ankle swelling
+ING-011,telmisartan,Telmisartan,ARB (Antihypertensive),"Monitor blood pressure, potassium, and kidney function"
+ING-012,enalapril,Enalapril,ACE Inhibitor,"Monitor blood pressure, potassium, and kidney function"
+ING-013,omeprazole,Omeprazole,Proton Pump Inhibitor,CYP2C19 inhibitor; verify compatibility with clopidogrel
+ING-014,pantoprazole,Pantoprazole,Proton Pump Inhibitor,Acid suppression agent
+ING-015,domperidone,Domperidone,Prokinetic / Antiemetic,QT prolongation precaution with interacting drugs
+ING-016,azithromycin,Azithromycin,Macrolide Antibiotic,QT prolongation precaution in susceptible patients
+ING-017,amoxicillin,Amoxicillin,Penicillin Antibiotic,Check penicillin allergy history before use
+ING-018,clavulanic_acid,Clavulanic Acid,Beta-lactamase Inhibitor,Paired with amoxicillin; check penicillin allergy history
+ING-019,cetirizine,Cetirizine,Antihistamine,May cause mild drowsiness in some individuals
+ING-020,chlorpheniramine,Chlorpheniramine,First-generation Antihistamine,Causes drowsiness; caution with other sedating agents
+ING-021,phenylephrine,Phenylephrine,Decongestant,Caution in hypertension and cardiovascular disease
+ING-022,furosemide,Furosemide,Loop Diuretic,"Monitor hydration, electrolytes, and blood pressure"
+ING-023,spironolactone,Spironolactone,Potassium-sparing Diuretic,Monitor serum potassium and renal function
+ING-024,levothyroxine,Levothyroxine,Thyroid Hormone,Take consistently on an empty stomach; separate from calcium/iron
+ING-025,lisinopril,Lisinopril,ACE Inhibitor,"Monitor blood pressure, potassium, and kidney function"
+ING-026,potassium_chloride,Potassium Chloride,Electrolyte Supplement,Monitor serum potassium levels especially with ACE inhibitors or ARBs
+ING-027,metoprolol,Metoprolol,Beta Blocker,Monitor heart rate and blood pressure; do not stop abruptly
+ING-028,atenolol,Atenolol,Beta Blocker,Monitor pulse and blood pressure; caution in asthma
+ING-029,propranolol,Propranolol,Non-selective Beta Blocker,Avoid in asthma or severe bradycardia
+ING-030,bisoprolol,Bisoprolol,Cardioselective Beta Blocker,Monitor heart rate and blood pressure
+ING-031,losartan,Losartan,ARB (Antihypertensive),"Monitor blood pressure, potassium, and kidney function"
+ING-032,olmesartan,Olmesartan,ARB (Antihypertensive),"Monitor blood pressure, potassium, and kidney function"
+ING-033,ramipril,Ramipril,ACE Inhibitor,"Monitor blood pressure, potassium, and kidney function"
+ING-034,hydrochlorothiazide,Hydrochlorothiazide,Thiazide Diuretic,"Monitor electrolytes, hydration, and blood pressure"
+ING-035,chlorthalidone,Chlorthalidone,Thiazide-like Diuretic,"Monitor potassium, sodium, and blood pressure"
+ING-036,rosuvastatin,Rosuvastatin,Statin (Lipid-lowering),Report unexplained muscle pain or weakness
+ING-037,fenofibrate,Fenofibrate,Fibrate (Lipid-lowering),Monitor muscle symptoms and liver/kidney tests
+ING-038,sitagliptin,Sitagliptin,Antidiabetic (DPP-4 Inhibitor),Monitor blood glucose and kidney function
+ING-039,vildagliptin,Vildagliptin,Antidiabetic (DPP-4 Inhibitor),Monitor blood glucose and liver tests
+ING-040,dapagliflozin,Dapagliflozin,Antidiabetic (SGLT2 Inhibitor),Stay hydrated; monitor for urinary or genital infections
+ING-041,empagliflozin,Empagliflozin,Antidiabetic (SGLT2 Inhibitor),Maintain hydration and monitor blood sugar
+ING-042,gliclazide,Gliclazide,Antidiabetic (Sulfonylurea),Monitor for hypoglycemia symptoms
+ING-043,pioglitazone,Pioglitazone,Antidiabetic (Thiazolidinedione),Monitor for fluid retention and weight gain
+ING-044,rabeprazole,Rabeprazole,Proton Pump Inhibitor,Take before breakfast
+ING-045,esomeprazole,Esomeprazole,Proton Pump Inhibitor,CYP2C19 inhibitor; verify compatibility with clopidogrel
+ING-046,ranitidine,Ranitidine,H2 Receptor Antagonist,Acid suppression agent
+ING-047,ondansetron,Ondansetron,5-HT3 Antiemetic,QT prolongation precaution with interacting drugs
+ING-048,ciprofloxacin,Ciprofloxacin,Fluoroquinolone Antibiotic,Separate from antacids/calcium/iron; tendon and QT precaution
+ING-049,levofloxacin,Levofloxacin,Fluoroquinolone Antibiotic,QT prolongation and tendon precaution
+ING-050,cefixime,Cefixime,Cephalosporin Antibiotic,Complete prescribed course; caution in beta-lactam allergy
+ING-051,doxycycline,Doxycycline,Tetracycline Antibiotic,Take with plenty of water; separate from dairy/calcium/iron
+ING-052,metronidazole,Metronidazole,Nitroimidazole Antibiotic,Strictly avoid alcohol during and 48 hours after course
+ING-053,aceclofenac,Aceclofenac,NSAID,Take with food; monitor stomach and kidney precautions
+ING-054,naproxen,Naproxen,NSAID,Monitor gastrointestinal and cardiovascular precautions
+ING-055,tramadol,Tramadol,Opioid Analgesic,May cause drowsiness or dizziness; caution with CNS depressants
+ING-056,montelukast,Montelukast,Leukotriene Receptor Antagonist,Usually taken in the evening
+ING-057,levocetirizine,Levocetirizine,Antihistamine,May cause mild drowsiness
+ING-058,fexofenadine,Fexofenadine,Non-sedating Antihistamine,Avoid taking with fruit juices
+ING-059,alprazolam,Alprazolam,Benzodiazepine,Causes sedation; avoid alcohol and driving
+ING-060,sertraline,Sertraline,SSRI Antidepressant,Monitor bleeding risk with antiplatelets/NSAIDs and serotonin interactions
+ING-061,escitalopram,Escitalopram,SSRI Antidepressant,QT prolongation and bleeding precaution with NSAIDs/antiplatelets
+ING-062,gabapentin,Gabapentin,Anticonvulsant / Neuropathic Pain,May cause dizziness or drowsiness
+ING-063,pregabalin,Pregabalin,Anticonvulsant / Neuropathic Pain,May cause drowsiness and swelling
+ING-064,digoxin,Digoxin,Cardiac Glycoside,Narrow therapeutic window; monitor pulse and potassium
+ING-065,amiodarone,Amiodarone,Class III Antiarrhythmic,Multiple CYP and QT interactions; requires specialist monitoring
+ING-066,calcium_carbonate,Calcium Carbonate,Mineral Supplement,Can reduce absorption of thyroid hormone and certain antibiotics
+ING-067,ferrous_sulfate,Ferrous Sulfate (Iron),Iron Supplement,Separate from thyroid hormone and fluoroquinolones

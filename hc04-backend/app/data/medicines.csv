@@ -1,0 +1,72 @@
+medicine_id,generic_name,brand_names,strengths,dosage_forms,active_ingredients
+MED-001,Paracetamol,Dolo 650|Crocin|Calpol|P-500,500 mg|650 mg,tablet|syrup,paracetamol
+MED-002,Ibuprofen + Paracetamol,Combiflam|Ibugesic Plus|Flexon,400 mg + 325 mg,tablet,ibuprofen|paracetamol
+MED-003,Ibuprofen,Brufen|Ibugesic|Advil,200 mg|400 mg|600 mg,tablet,ibuprofen
+MED-004,Diclofenac,Voveran|Voltaren|Diclogesic,50 mg|75 mg,tablet|gel,diclofenac
+MED-005,Aspirin,Ecosprin|Disprin|Loprin,75 mg|150 mg|325 mg,tablet,aspirin
+MED-006,Clopidogrel,Clopilet|Plavix|Clopivas|Deplatt,75 mg,tablet,clopidogrel
+MED-007,Aspirin + Clopidogrel,Clopilet A|Deplatt A|Clopivas AP,75 mg + 75 mg|150 mg + 75 mg,tablet,aspirin|clopidogrel
+MED-008,Warfarin,Warf|Coumadin,1 mg|2 mg|5 mg,tablet,warfarin
+MED-009,Metformin,Glycomet|Glucophage|Obimet,500 mg|850 mg|1000 mg,tablet,metformin
+MED-010,Glimepiride,Amaryl|Glimestar|Glimer,1 mg|2 mg|4 mg,tablet,glimepiride
+MED-011,Metformin + Glimepiride,Glycomet GP|Amaryl M|Glimestar M,500 mg + 1 mg|500 mg + 2 mg,tablet,metformin|glimepiride
+MED-012,Atorvastatin,Atorva|Lipitor|Tonact,10 mg|20 mg|40 mg,tablet,atorvastatin
+MED-013,Amlodipine,Amlong|Norvasc|Amlovas,2.5 mg|5 mg|10 mg,tablet,amlodipine
+MED-014,Telmisartan,Telma|Micardis|Telsar,20 mg|40 mg|80 mg,tablet,telmisartan
+MED-015,Telmisartan + Amlodipine,Telma AM|Telsar AM,40 mg + 5 mg|80 mg + 5 mg,tablet,telmisartan|amlodipine
+MED-016,Enalapril,Envas|Vasotec,2.5 mg|5 mg|10 mg,tablet,enalapril
+MED-017,Omeprazole,Omez|Prilosec|Ocid,20 mg|40 mg,capsule,omeprazole
+MED-018,Pantoprazole,Pan 40|Pantocid|Protonix,20 mg|40 mg,tablet,pantoprazole
+MED-019,Pantoprazole + Domperidone,Pan-D|Pantocid DSR,40 mg + 30 mg,capsule,pantoprazole|domperidone
+MED-020,Azithromycin,Azithral|Zithromax|Azee,250 mg|500 mg,tablet,azithromycin
+MED-021,Amoxicillin + Clavulanic Acid,Augmentin|Moxikind CV|Clavam,375 mg|625 mg,tablet,amoxicillin|clavulanic_acid
+MED-022,Cetirizine,Cetzine|Zyrtec|Okacet,10 mg,tablet,cetirizine
+MED-023,Paracetamol + Phenylephrine + Chlorpheniramine,Sinarest|Cheston Cold|Wikoryl,500 mg + 10 mg + 2 mg,tablet,paracetamol|phenylephrine|chlorpheniramine
+MED-024,Furosemide,Lasix|Frusenex,20 mg|40 mg,tablet,furosemide
+MED-025,Spironolactone,Aldactone,25 mg|50 mg,tablet,spironolactone
+MED-026,Levothyroxine,Thyronorm|Eltroxin|Synthroid,25 mcg|50 mcg|100 mcg,tablet,levothyroxine
+MED-027,Lisinopril,Zestril|Prinivil|Listril|Lipril,2.5 mg|5 mg|10 mg|20 mg,tablet,lisinopril
+MED-028,Potassium Chloride,Klor-Con|Potklor|K-Lor,600 mg|750 mg,tablet|syrup,potassium_chloride
+MED-029,Metoprolol,Betaloc|Metolar|Metocard|Seloken,25 mg|50 mg|100 mg,tablet,metoprolol
+MED-030,Atenolol,Tenormin|Aten|Betacard,25 mg|50 mg|100 mg,tablet,atenolol
+MED-031,Propranolol,Inderal|Ciplar|Betacap,10 mg|20 mg|40 mg,tablet,propranolol
+MED-032,Bisoprolol,Concor|Bisoheart|Corbis,2.5 mg|5 mg|10 mg,tablet,bisoprolol
+MED-033,Losartan,Losar|Repace|Cozaar,25 mg|50 mg|100 mg,tablet,losartan
+MED-034,Losartan + Hydrochlorothiazide,Losar H|Repace H,50 mg + 12.5 mg,tablet,losartan|hydrochlorothiazide
+MED-035,Olmesartan,Olmezest|Olsar|Benicar,20 mg|40 mg,tablet,olmesartan
+MED-036,Ramipril,Cardace|Ramistar|Altace,2.5 mg|5 mg|10 mg,tablet,ramipril
+MED-037,Telmisartan + Hydrochlorothiazide,Telma H|Telsar H|Micardis Plus,40 mg + 12.5 mg|80 mg + 12.5 mg,tablet,telmisartan|hydrochlorothiazide
+MED-038,Telmisartan + Chlorthalidone,Telma CT|Telsar CT,40 mg + 12.5 mg,tablet,telmisartan|chlorthalidone
+MED-039,Rosuvastatin,Rosuvas|Rozavel|Crestor,5 mg|10 mg|20 mg|40 mg,tablet,rosuvastatin
+MED-040,Atorvastatin + Aspirin,Atorva Gold|Ecosprin AV|Stator Asp,10 mg + 75 mg|20 mg + 75 mg,capsule|tablet,atorvastatin|aspirin
+MED-041,Rosuvastatin + Fenofibrate,Rosuvas F|Rozavel F,10 mg + 160 mg,tablet,rosuvastatin|fenofibrate
+MED-042,Sitagliptin,Januvia|Istavel|Zita,50 mg|100 mg,tablet,sitagliptin
+MED-043,Sitagliptin + Metformin,Janumet|Istamet|Zita Met,50 mg + 500 mg|50 mg + 1000 mg,tablet,sitagliptin|metformin
+MED-044,Vildagliptin + Metformin,Galvus Met|Zomelis Met|Jalra M,50 mg + 500 mg|50 mg + 850 mg,tablet,vildagliptin|metformin
+MED-045,Dapagliflozin,Forxiga|Dapa|Udapa,5 mg|10 mg,tablet,dapagliflozin
+MED-046,Empagliflozin,Jardiance|Gibtulio,10 mg|25 mg,tablet,empagliflozin
+MED-047,Gliclazide,Diamicron|Glizid|Reclide,40 mg|60 mg|80 mg,tablet,gliclazide
+MED-048,Pioglitazone,Pioglar|Pioz|Actos,15 mg|30 mg,tablet,pioglitazone
+MED-049,Rabeprazole,Razo|Rablet|Aciphex,20 mg,tablet,rabeprazole
+MED-050,Esomeprazole,Nexpro|Sompraz|Nexium,20 mg|40 mg,tablet|capsule,esomeprazole
+MED-051,Ranitidine,Rantac|Zinetac|Aciloc,150 mg|300 mg,tablet,ranitidine
+MED-052,Ondansetron,Emeset|Ondem|Zofran,4 mg|8 mg,tablet,ondansetron
+MED-053,Ciprofloxacin,Ciplox|Cifran|Cipro,250 mg|500 mg,tablet,ciprofloxacin
+MED-054,Levofloxacin,Levomac|L-Cin|Tavanic,500 mg|750 mg,tablet,levofloxacin
+MED-055,Cefixime,Taxim-O|Zifi|Mahacef,100 mg|200 mg,tablet,cefixime
+MED-056,Doxycycline,Doxy-1|Doxt-SL|Vibramycin,100 mg,capsule|tablet,doxycycline
+MED-057,Metronidazole,Flagyl|Metrogyl,200 mg|400 mg,tablet,metronidazole
+MED-058,Aceclofenac + Paracetamol,Zerodol-P|Hifenac-P|Aceclo Plus,100 mg + 325 mg,tablet,aceclofenac|paracetamol
+MED-059,Naproxen,Naprosyn|Naxdom,250 mg|500 mg,tablet,naproxen
+MED-060,Tramadol + Paracetamol,Ultracet|Calpol T|Dolokind Plus,37.5 mg + 325 mg,tablet,tramadol|paracetamol
+MED-061,Montelukast + Levocetirizine,Montair LC|Telekast-L|Montek LC,10 mg + 5 mg,tablet,montelukast|levocetirizine
+MED-062,Fexofenadine,Allegra|Fexova,120 mg|180 mg,tablet,fexofenadine
+MED-063,Alprazolam,Alprax|Restyl|Xanax,0.25 mg|0.5 mg,tablet,alprazolam
+MED-064,Sertraline,Serlift|Daxid|Zoloft,25 mg|50 mg|100 mg,tablet,sertraline
+MED-065,Escitalopram,Nexito|Cipralex|Stalopam,5 mg|10 mg|20 mg,tablet,escitalopram
+MED-066,Gabapentin,Gabantin|Neurontin,100 mg|300 mg,capsule|tablet,gabapentin
+MED-067,Pregabalin,Lyrica|Pregaba|Maxgalin,75 mg|150 mg,capsule,pregabalin
+MED-068,Digoxin,Lanoxin|Dixina,0.25 mg,tablet,digoxin
+MED-069,Amiodarone,Cordarone|Tachyra,100 mg|200 mg,tablet,amiodarone
+MED-070,Calcium Carbonate,Shelcal|Gemcal|Calcirol,500 mg,tablet,calcium_carbonate
+MED-071,Ferrous Sulfate,Fefol|Autrin|Ferium,100 mg|200 mg,tablet|capsule,ferrous_sulfate
