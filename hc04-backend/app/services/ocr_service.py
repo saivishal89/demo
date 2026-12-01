@@ -5,9 +5,7 @@ import re
 from functools import lru_cache
 
 import httpx
-import numpy as np
 from fastapi import UploadFile
-from PIL import Image
 from sqlalchemy.orm import Session
 
 from app.config import settings
@@ -81,6 +79,9 @@ def _merge_ocr_boxes_into_lines(ocr_result: list) -> list[str]:
 
 
 def _extract_lines_with_rapidocr(image_bytes: bytes) -> list[str]:
+    import numpy as np
+    from PIL import Image
+
     engine = _get_rapidocr_engine()
     image = Image.open(io.BytesIO(image_bytes)).convert("RGB")
     result, _ = engine(np.array(image))

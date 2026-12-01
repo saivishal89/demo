@@ -1,6 +1,6 @@
+import csv
 from pathlib import Path
 
-import pandas as pd
 from sqlalchemy.orm import Session
 
 from app.config import settings
@@ -8,31 +8,40 @@ from app.database.models import Ingredient, Interaction, Medicine, MedicineIngre
 
 
 def _split_pipe(value: object) -> list[str]:
-    if value is None or (isinstance(value, float) and pd.isna(value)):
+    if value is None:
         return []
     return [part.strip() for part in str(value).split("|") if part.strip()]
+
+
+def _read_csv_rows(path: Path) -> list[dict[str, str]]:
+    with path.open(mode="r", encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        return [
+            {k: (v or "").strip() for k, v in row.items() if k is not None}
+            for row in reader
+        ]
 
 
 def seed_database(db: Session, data_dir: Path | None = None) -> dict[str, int]:
     """Idempotently seed or top-up reference ingredients, medicines, and interactions from CSV."""
     resolved_dir = data_dir or settings.data_dir
-    ref_df = pd.read_csv(resolved_dir / "drug_reference.csv").fillna("")
-    med_df = pd.read_csv(resolved_dir / "medicines.csv").fillna("")
-    int_df = pd.read_csv(resolved_dir / "interactions.csv").fillna("")
+    ref_rows = _read_csv_rows(resolved_dir / "drug_reference.csv")
+    med_rows = _read_csv_rows(resolved_dir / "medicines.csv")
+    int_rows = _read_csv_rows(resolved_dir / "interactions.csv")
 
     existing_ingredients = {ing.name: ing for ing in db.query(Ingredient).all()}
     ingredients_by_name: dict[str, Ingredient] = dict(existing_ingredients)
 
-    for _, row in ref_df.iterrows():
-        canonical_name = str(row["name"]).strip().lower()
-        if canonical_name in ingredients_by_name:
+    for row in ref_rows:
+        canonical_name = row.get("name", "").lower()
+        if not canonical_name or canonical_name in ingredients_by_name:
             continue
         ingredient = Ingredient(
-            id=str(row["ingredient_id"]).strip(),
+            id=row["ingredient_id"],
             name=canonical_name,
-            display_name=str(row["display_name"]).strip(),
-            drug_class=str(row.get("drug_class", "")).strip(),
-            notes=str(row.get("notes", "")).strip(),
+            display_name=row["display_name"],
+            drug_class=row.get("drug_class", ""),
+            notes=row.get("notes", ""),
         )
         db.add(ingredient)
         ingredients_by_name[canonical_name] = ingredient
@@ -48,21 +57,21 @@ def seed_database(db: Session, data_dir: Path | None = None) -> dict[str, int]:
         ).all()
     }
 
-    for _, row in med_df.iterrows():
-        med_id = str(row["medicine_id"]).strip()
+    for row in med_rows:
+        med_id = row["medicine_id"]
         if med_id not in existing_med_ids:
             medicine = Medicine(
                 id=med_id,
-                generic_name=str(row["generic_name"]).strip(),
-                brand_names=str(row["brand_names"]).strip(),
-                strengths=str(row["strengths"]).strip(),
-                dosage_forms=str(row["dosage_forms"]).strip(),
+                generic_name=row["generic_name"],
+                brand_names=row.get("brand_names", ""),
+                strengths=row.get("strengths", ""),
+                dosage_forms=row.get("dosage_forms", ""),
             )
             db.add(medicine)
             db.flush()
             existing_med_ids.add(med_id)
 
-        for ing_name in _split_pipe(row["active_ingredients"]):
+        for ing_name in _split_pipe(row.get("active_ingredients", "")):
             ing_obj = ingredients_by_name.get(ing_name.lower())
             if ing_obj is not None and (med_id, ing_obj.id) not in existing_links:
                 db.add(
@@ -74,12 +83,12 @@ def seed_database(db: Session, data_dir: Path | None = None) -> dict[str, int]:
                 existing_links.add((med_id, ing_obj.id))
 
     existing_int_ids = {row[0] for row in db.query(Interaction.id).all()}
-    for _, row in int_df.iterrows():
-        int_id = str(row["interaction_id"]).strip()
+    for row in int_rows:
+        int_id = row["interaction_id"]
         if int_id in existing_int_ids:
             continue
-        ing_a = ingredients_by_name.get(str(row["ingredient_a"]).strip().lower())
-        ing_b = ingredients_by_name.get(str(row["ingredient_b"]).strip().lower())
+        ing_a = ingredients_by_name.get(row.get("ingredient_a", "").lower())
+        ing_b = ingredients_by_name.get(row.get("ingredient_b", "").lower())
         if ing_a is None or ing_b is None:
             continue
         db.add(
@@ -87,10 +96,10 @@ def seed_database(db: Session, data_dir: Path | None = None) -> dict[str, int]:
                 id=int_id,
                 ingredient_a=ing_a.id,
                 ingredient_b=ing_b.id,
-                severity=str(row["severity"]).strip().lower(),
-                description=str(row["description"]).strip(),
-                recommendation=str(row["recommendation"]).strip(),
-                source=str(row["source"]).strip(),
+                severity=row.get("severity", "unknown").lower(),
+                description=row.get("description", ""),
+                recommendation=row.get("recommendation", ""),
+                source=row.get("source", ""),
             )
         )
         existing_int_ids.add(int_id)
